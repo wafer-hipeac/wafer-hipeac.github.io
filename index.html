@@ -16,6 +16,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=20261126i">
+  <style>
+    .poster-call {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+      gap: 6px 20px; padding: 12px 16px; background: var(--gold); color: #10142c;
+      text-align: center; font-size: 1rem; line-height: 1.4;
+    }
+    .poster-call strong { font: 800 .88rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .08em; }
+    .poster-call a, .poster-contact a { color: inherit; font-weight: 800; text-decoration: underline; text-underline-offset: .2em; }
+    .poster-contact { margin-top: 24px; }
+    @media (max-width: 720px) {
+      .poster-call { flex-direction: column; gap: 3px; font-size: .94rem; }
+    }
+  </style>
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -37,6 +50,11 @@
   </svg>
 
   <header class="hero pic" id="top" style="--bg:url('assets/bg/clyde-night-2560.jpg');--bg-s:url('assets/bg/clyde-night-1280.jpg');--pos:45% 55%;--b:1">
+    <div class="poster-call" id="posters">
+      <strong>Call for posters</strong>
+      <span>Interested in presenting a poster at the workshop?</span>
+      <a href="mailto:luo.mai@ed.ac.uk?subject=HiPEAC%202027%20Wafer-Scale%20Workshop%20-%20Poster%20enquiry">Contact the organizers <span aria-hidden="true">↗</span></a>
+    </div>
     <nav class="nav wrap" aria-label="Main">
       <a class="brand" href="#top">
         <span class="brand-mark" aria-hidden="true"></span>
@@ -177,6 +195,7 @@
       <div class="wrap">
         <p class="label"><svg><use href="#lattice"/></svg>Organizers</p>
         <h2>Organizing committee</h2>
+        <p class="poster-contact">To present a poster, email Luo Mai at <a href="mailto:luo.mai@ed.ac.uk?subject=HiPEAC%202027%20Wafer-Scale%20Workshop%20-%20Poster%20enquiry">luo.mai@ed.ac.uk</a>.</p>
         <div class="org-grid">
           <div class="org-role">
             <h3>Program Chairs</h3>
